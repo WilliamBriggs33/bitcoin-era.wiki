@@ -1,0 +1,4 @@
+Connect your exchange account with API keys and create your crypto bot instantly like https://crypto-daily.org/bitcoin-era-review-2022/. Crypto FX pairs are leveraged instruments which allow you to open positions in greater size than you available collateral. Please note that leveraged instruments amplify both trading gains and losses. You can find the relevant margin requirements for Crypto FX.
+
+Of these, bitcoin, ether , ripple, bitcoin cash and litecoin are among the most valuable by market capitalisation. Unlike traditional currencies, cryptocurrencies exist only as a shared digital record of ownership, stored on a blockchain. When a user wants to send cryptocurrency units to another user, they send it to that user’s digital wallet. The transaction isn’t considered final until it has been verified and added to the blockchain through a process called mining.
+![](https://imagizer.imageshack.com/img924/7946/0CJSCx.jpg)
